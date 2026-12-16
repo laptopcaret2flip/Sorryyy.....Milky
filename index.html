@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ef">
+<title>For Milky 💗</title>
+<style>
+:root{--pink:#e85b91;--deep:#9d4268;--ink:#713b55}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:radial-gradient(circle at top left,#fff 0,#ffe6ef 42%,#fbd0e0 100%);overflow-x:hidden}
+main{width:min(92%,520px);margin:32px auto 48px;position:relative;z-index:1}
+.panel{background:rgba(255,255,255,.87);border:1px solid white;border-radius:28px;padding:30px 24px;text-align:center;box-shadow:0 18px 55px #b94d7920;margin:18px 0}
+.eyebrow{font:600 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c46a8d}
+h1,h2{color:#cf4e83;margin:12px 0}h1{font-size:clamp(32px,8vw,46px)}h2{font-size:27px}
+p{font-size:17px;line-height:1.8;margin:14px 0}
+button{border:0;border-radius:999px;padding:14px 22px;background:var(--pink);color:white;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 8px 18px #e85b9140;margin:8px;transition:left .22s ease,top .22s ease,transform .2s}
+button:active{transform:scale(.96)}
+button.alt{background:white;color:var(--deep);border:1px solid #f1b6cc;box-shadow:none}
+.small{font:13px Arial,sans-serif;color:#a46a82}
+#reply{min-height:28px;color:#c34c7c;font:600 15px Arial,sans-serif;margin-top:12px}
+.button-area{position:relative;min-height:76px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+#timeBtn{position:relative;z-index:3}
+.poem{font-size:18px;line-height:2.05;color:#81415e}
+.poem .line{display:block;opacity:0;animation:appear .8s forwards}
+.poem .line:nth-child(1){animation-delay:.2s}.poem .line:nth-child(2){animation-delay:.8s}.poem .line:nth-child(3){animation-delay:1.4s}.poem .line:nth-child(4){animation-delay:2s}.poem .line:nth-child(5){animation-delay:2.6s}
+.note{font-size:16px;font-style:italic;color:#b64e7c;margin-top:22px}
+.video-wrap{margin:20px auto 8px;max-width:390px}
+video{width:100%;max-height:520px;object-fit:contain;background:#2b1721;border-radius:18px;box-shadow:0 12px 30px #8b45652b}
+.rose{font-size:82px;display:block;animation:rose 2s ease-in-out infinite}
+.footer{font:12px Arial,sans-serif;color:#b17b92;text-align:center;margin:25px}
+.float{position:fixed;bottom:-35px;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:.7}
+@keyframes appear{to{opacity:1;transform:translateY(0)}}@keyframes rise{to{transform:translateY(-115vh) rotate(300deg);opacity:0}}@keyframes rose{50%{transform:scale(1.08) rotate(-4deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="panel" id="start">
+<div class="eyebrow">A little message for you</div><div style="font-size:58px">💌</div>
+<h1>Hey, Milky</h1><p>Someone has something from the heart to tell you…</p>
+<button onclick="showSection('sorry')">Open your message 💗</button>
+</section>
+
+<section class="panel" id="sorry" hidden>
+<div style="font-size:58px">🥺</div><h2>I'm Sorry, Milky</h2>
+<p>I'm really sorry. I never wanted to hurt you. ❤️</p>
+<p>I genuinely regret anything I did that made you feel bad. I hope we can talk when you're ready.</p>
+<p class="small">No pressure. Your feelings and your time matter.</p>
+<div class="button-area">
+<button onclick="showSection('poem')">It's okay ❤️</button>
+<button class="alt" id="timeBtn" onclick="showTimeMessage()">I need some time 🌸</button>
+</div>
+<div id="reply" aria-live="polite"></div>
+<p class="small">P.S. The second button is a little playful — you can still tap it. 😊</p>
+</section>
+
+<section class="panel" id="poem" hidden>
+<div class="eyebrow">A few lines for you</div><h2>Khubsurat</h2>
+<div class="poem">
+<span class="line">Ki tum khubsurat jaise chand lagti ho</span>
+<span class="line">Tum nadan par pyare behisab lagti ho.</span>
+<span class="line">Ye kaach ka tukda tumhe ye kya batayega</span>
+<span class="line">Tumhari khubsurati</span>
+<span class="line">Meri aankhon se dekho tum lajawaab lagti ho</span>
+</div>
+<p class="note">Meri nazron mein tumhari khoobsurati ka ek chhota sa ehsaas hai, Milky. ❤️</p>
+<button onclick="showSection('important')">Next 💞</button>
+</section>
+
+<section class="panel" id="important" hidden>
+<div style="font-size:58px">❤️</div><h2>You Are Important</h2>
+<p>Milky, tum mere liye bahut important ho. Tumhari presence, tumhari baatein aur tumhari chhoti-chhoti khushiyan mere din ko special bana deti hain.</p>
+<button onclick="showSection('miss')">Something I missed… 🥹</button>
+</section>
+
+<section class="panel" id="miss" hidden>
+<div class="eyebrow">A little memory</div><h2>I Missed You 💗</h2>
+<p>Din bhar tumhari yaad aati rahi. Socha, tumhari ek video yahan rakh doon — ek chhoti si memory.</p>
+<div class="video-wrap"><video controls playsinline preload="metadata"><source src="milky-video-1.mp4" type="video/mp4">Your browser does not support this video.</video></div>
+<p class="small">A personal memory, shared with care.</p>
+<button onclick="showSection('rose')">One last thing 🌹</button>
+</section>
+
+<section class="panel" id="rose" hidden>
+<div class="eyebrow">For you</div><span class="rose">🌹</span><h2>For Milky</h2>
+<p>I hope this little surprise brings a smile. I'm sorry, and whenever you're ready, I'd like to make things better through my actions too. ❤️</p>
+<p class="small">Take your time. — With care 💗</p>
+</section>
+<div class="footer">Made with care, just for Milky 💕</div>
+</main>
+<script>
+function showSection(id){
+ document.querySelectorAll('main .panel').forEach(el=>el.hidden=true);
+ document.getElementById(id).hidden=false;window.scrollTo({top:0,behavior:'smooth'});
+}
+function showTimeMessage(){
+ document.getElementById('reply').textContent="I understand, Milky. Take your time. 🌷";
+}
+const timeBtn=document.getElementById('timeBtn');
+timeBtn.addEventListener('mouseenter',()=>{
+ if(window.matchMedia('(hover: hover)').matches){
+  const area=timeBtn.parentElement.getBoundingClientRect();
+  const maxX=Math.max(0,area.width-timeBtn.offsetWidth-12);
+  const maxY=Math.max(0,area.height-timeBtn.offsetHeight-8);
+  timeBtn.style.position='absolute';
+  timeBtn.style.left=(Math.random()*maxX)+'px';
+  timeBtn.style.top=(Math.random()*maxY)+'px';
+ }
+});
+setInterval(()=>{
+ const el=document.createElement('span');el.className='float';
+ el.textContent=['💗','💕','🌸','♡'][Math.floor(Math.random()*4)];
+ el.style.left=Math.random()*100+'vw';el.style.fontSize=(16+Math.random()*18)+'px';
+ el.style.animationDuration=(6+Math.random()*5)+'s';document.body.appendChild(el);
+ setTimeout(()=>el.remove(),12000);
+},850);
+</script>
+</body></html>
